@@ -1,0 +1,24 @@
+### You can get precompiled versions from
+1. [App release on GitHub](https://github.com/TheBottleCyber/LeviathanBot/releases).
+2. [Docker compose file](https://github.com/TheBottleCyber/LeviathanBot/blob/master/docker-compose.yml) You can also want [compile .NET core source code](https://github.com/TheBottleCyber/LeviathanBot) for different platforms.
+
+***
+
+### Docker Installation Process
+1. Install Docker for Linux. It will pull .NET Core from the image.
+   *  Install Docker Engine: `sh <(curl -fsSL get.docker.com)`
+   *  Download and install docker-compose: https://docs.docker.com/compose/install/
+2. Pull latest pre-compiled version
+   * Create directory where you want hold `docker-compose.yml` file and locate to it
+   * Download latest docker-compose file: `curl https://raw.githubusercontent.com/TheBottleCyber/LeviathanBot/master/docker-compose.yml > docker-compose.yml`
+   * Run pulling from docker hub: `docker-compose pull`
+   * Make sure you have own `settings.json` file in `/opt/leviathan/settings.json`
+   * Run containers from docker-compose: `docker-compose up -d`
+
+### Linux Installation Process with build from sources
+1. Clone git repository to needed directory: `git clone https://github.com/TheBottleCyber/LeviathanBot.git`
+2. Go to source files folder: `cd LeviathanBot`
+3. Create settings file from default `cp settings.def.json settings.json` and **edit it** to your needs
+4. Build from source code: `dotnet publish -c Release -o ./output`
+5. Move your `settings.json` file from source code directory to output folder `mv settings.json ./output/settings.json`
+6. Locate to output folder and run three executables `dotnet Leviathan.Bot` and `dotnet Leviathan.Web` and `dotnet Leviathan.Worker`
