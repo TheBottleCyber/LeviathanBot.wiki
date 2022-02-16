@@ -1,49 +1,25 @@
-### Check [this page](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings) to find out how to obtain all required data.
+### Check [this page](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings) to find out how to obtain all required data
+Current settings.json schema is: [settings.def.json](https://github.com/TheBottleCyber/LeviathanBot/blob/master/settings.def.json)
 
 ***
 
-## Understanding settings.json
-Current settings.def.json schema:
+## ESIConfig
+- `"EsiUrl"`: **dont need to change**
+- `"DataSource"`: **need to change if you are for example in china with Singularity server**
+- `"ClientId"`: **need to change to your [ESI Client Id](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings)**
+- `"SecretKey"`: **need to change to your [Secret Key](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings)**
+- `"CallbackUrl"`: **this is your domain with or without a subdomain or an IP address with a port must necessarily stand at the end /evecallback also the link [is inserted on the eve sso website](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings)**
+- `"UserAgent"`: **dont need to change otherwise you made fork or anything**
 
-```
-{
-  "ESIConfig": {
-    "EsiUrl": "https://esi.evetech.net/",
-    "DataSource": "Tranquility",
-    "ClientId": "**********",
-    "SecretKey": "**********",
-    "CallbackUrl": "http://localhost/evecallback",
-    "UserAgent": "LEVIATHAN"
-  },
-  "DiscordConfig": {
-    "ClientId": 0,
-    "ClientSecret": "**********",
-    "BotToken": "**********",
-    "CallbackUrl": "http://localhost/discordcallback",
-    "ServerGuildId": 0
-  },
-  "DatabaseConfig": {
-    "ConnectionString": "localSqlite.db"
-  },
-  "BotConfig": {
-    "Language": "en-US",
-    "WelcomeMessageEnabled": false,
-    "WelcomeMessage": "message",
-    "WelcomeMessageChannelId": 0,
-    "PingCommandPeoples": [],
-    "PingCommandMessage": "",
-    "EnforceCorporationTicker": true,
-    "EnforceAllianceTicker": false,
-    "EnforceCharacterName": true,
-    "RemoveRolesIfTokenIsInvalid": true,
-    "AuthGroups": [
-      {
-        "AllowedCorporations": ["CORP_TICKER"],
-        "AllowedCharacters": ["Character Name"],
-        "AllowedAlliances": ["ALLY_TICKER"],
-        "DiscordRoles": ["Discord Role"]
-      }
-    ]
-  }
-}
-```
+## DiscordConfig
+- `"ClientId"`: **need to change to your [Client Id](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings)**
+- `"ClientSecret"`: **need to change to your [Client Secret](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings)**
+- `"BotToken"`: **need to change to your [Bot Token](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings)**
+- `"CallbackUrl"`: **this is your domain with or without a subdomain or an IP address with a port must necessarily stand at the end /discordcallback also the link [is inserted on the discord developer website](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings)**
+- `"ServerGuildId"`: **need to change to your [Server Guild Id](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings)**
+
+## DatabaseConfig
+- `"ConnectionString"`: **need to change to your database file path**
+
+## BotConfig
+- `"Language"`: **need to change to your language or use default `"en-US"`**
