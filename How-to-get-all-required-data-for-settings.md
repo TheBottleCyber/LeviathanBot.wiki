@@ -22,3 +22,13 @@ Read below for the detailed explanation.
 - Add `Discord Bot` to you group using this link: `https://discord.com/api/oauth2/authorize?client_id=YOUR_BOT_CLIENT_ID&permissions=8&scope=bot%20applications.commands`. Replace `YOUR_BOT_CLIENT_ID` by your Discord app `Client ID`
 
   - **IMPORTANT!** Make sure **bot** on top of the common member roles in the `Discord group role` settings window. The order of roles in the Discord settings window is important! Role can only make changes to the roles which are positioned below it.
+
+## CCP IDs
+#### Developer Application
+- Go to CCP [website](https://developers.eveonline.com/applications)
+- Login with your account
+- Add new application
+- Select `Authentication & API Access` connection type
+- Select required ESI permissions. Note that it is adviced to select everything as these permissions don't expose anything on their own and just means that your app is allowed to work with them.
+- Enter callback url identical to the external address in settings.json file like: `http://127.0.0.1:3000/evecallback`. You can do it later when you setup your bot instance and find out what external `address/port/domain` you will use.
+Remember Client ID and Secret Key from apps main page (will be put into settings.json)
