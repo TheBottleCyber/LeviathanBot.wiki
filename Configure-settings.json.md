@@ -23,3 +23,8 @@ Current settings.json schema is: [settings.def.json](https://github.com/TheBottl
 
 ## BotConfig
 - `"Language"`: **need to change to your language or use default `"en-US"`**
+- `"WelcomeMessageEnabled"` `"WelcomeMessage"` `"WelcomeMessageChannelId"`: **need to change if you want welcome message to user**
+- `"PingCommandPeoples"` `"PingCommandMessage"`: **need to change if you want use /ping command in discord**
+- `"EnforceCorporationTicker"`: **need to change if you want to add to discord nickname corporation ticker or use default `true`**
+- `"EnforceAllianceTicker"`: **need to change if you want to add to discord nickname alliance ticker or use default `false`**
+- `"EnforceCharacterName"`: **need to change if you want to add to discord nickname character name or use default `true`**
