@@ -4,7 +4,7 @@
 
 ***
 
-### Docker Installation Process
+### Docker installation
 1. Install Docker for Linux. It will pull .NET Core from the image.
    *  Install Docker Engine: `sh <(curl -fsSL get.docker.com)`
    *  Download and install docker-compose: https://docs.docker.com/compose/install/
@@ -15,7 +15,7 @@
    * [Make sure you have own `settings.json` file](https://github.com/TheBottleCyber/LeviathanBot/wiki/Configure-settings.json) in `/opt/leviathan/settings.json`
    * Run containers from docker-compose: `docker-compose up -d`
 
-### Linux Installation Process with build from sources
+### Linux installation from sources
 1. Clone git repository to needed directory: `git clone https://github.com/TheBottleCyber/LeviathanBot.git`
 2. Go to source files folder: `cd LeviathanBot`
 3. Create settings file from default `cp settings.def.json settings.json` and **[edit it](https://github.com/TheBottleCyber/LeviathanBot/wiki/Configure-settings.json)** to your needs
