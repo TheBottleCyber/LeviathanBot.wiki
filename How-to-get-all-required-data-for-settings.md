@@ -8,3 +8,13 @@ This guide also covers one important thing: how to correctly bind your Discord, 
 Read below for the detailed explanation.
 
 ## Discord IDs
+### Channel and guild identifiers
+- Enable Developer Mode on Desktop Client: https://discordia.me/developer-mode
+- Right click on any channel or group icon and select Copy ID to copy the ID into clipboard. Then you can paste it into config.
+#### Bot ID
+- Go to [settings](https://discord.com/developers/applications) and create new application
+- Go to **General Information** page remember **Client Secret** and **Client Id** value will be put into settings.json
+- Add **redirect on page** based on your `ip:port` or `domain`
+- Go to **Bot** page and remember **Token** value will be put into settings.json
+- Enable all intents
+![68747470733a2f2f6d656469612e646973636f72646170702e6e65742f6174746163686d656e74732f3433393333313839393633313037353332392f3737323339373037333339313238383334302f756e6b6e6f776e2e706e67](https://user-images.githubusercontent.com/55963309/154323937-c4ef385b-226b-4a07-92f8-90efa9694e96.png)
