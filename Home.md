@@ -9,3 +9,8 @@
 - [DiscordConfig](https://github.com/TheBottleCyber/LeviathanBot/wiki/Configure-settings.json#discordconfig)
 - [DatabaseConfig](https://github.com/TheBottleCyber/LeviathanBot/wiki/Configure-settings.json#databaseconfig)
 - [BotConfig](https://github.com/TheBottleCyber/LeviathanBot/wiki/Configure-settings.json#botconfig)
+
+### [How to get all required data for settings](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings)
+- [Introduction](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings#introduction)
+- [Discord IDs](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings#discord-ids)
+- [CCP IDs](https://github.com/TheBottleCyber/LeviathanBot/wiki/How-to-get-all-required-data-for-settings#ccp-ids)
