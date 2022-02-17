@@ -21,4 +21,9 @@
 3. Create settings file from default `cp settings.def.json settings.json` and **[edit it](https://github.com/TheBottleCyber/LeviathanBot/wiki/Configure-settings.json)** to your needs
 4. Build from source code: `dotnet publish -c Release -o ./output`
 5. Move your `settings.json` file from source code directory to output folder `mv settings.json ./output/settings.json`
-6. Locate to output folder and run `dotnet Leviathan.Runner.dll`. Please aware, this function may not work correctly, it is better to create [linux services](https://medium.com/@benmorel/creating-a-linux-service-with-systemd-611b5c8b91d6) working with [dotnet utility](https://swimburger.net/blog/dotnet/how-to-run-a-dotnet-core-console-app-as-a-service-using-systemd-on-linux)
+6. Locate to output folder and run `dotnet Leviathan.Runner.dll`. Please aware, this running method may not work correctly, it is better to create [linux services](https://medium.com/@benmorel/creating-a-linux-service-with-systemd-611b5c8b91d6) working with [dotnet utility](https://swimburger.net/blog/dotnet/how-to-run-a-dotnet-core-console-app-as-a-service-using-systemd-on-linux)
+
+### Windows installation using precompiled executables
+1. Find latest [app release](https://github.com/TheBottleCyber/LeviathanBot/releases) and download with unpacking to folder
+2. Locate folder where bot is and create settings file from default `copy settings.def.json settings.json` and **[edit it](https://github.com/TheBottleCyber/LeviathanBot/wiki/Configure-settings.json)** to your needs
+3. Run `Leviathan.Runner.exe`. Please aware, this running method may not work correctly, it is better to create **windows services** or using docker installation with **Docker Desktop**
